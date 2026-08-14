@@ -7,25 +7,25 @@ helps software developers parallelize their programs with threads by discovering
 * [**ElastiSim** (external repository)](https://github.com/elastisim) [(website)](https://elastisim.github.io) \
   is a batch-system simulator supporting the evaluation of scheduling algorithms for malleable workloads.
 
-* [**Ensima** (local repository)](https://github.com/tuda-hpclab/ensima) \
+* [**Ensima**](https://github.com/tuda-hpclab/ensima) \
   uses Bayesian optimization to accelerate parameter tuning for expensive finite element simulations.
 
 * [**Extra-P** (external repository)](https://github.com/extra-p/extrap) \
   helps developers analyze the scaling behavior of parallel programs by learning performance models automatically from a small set of performance measurements.
 
-* [**FTIO** (local repository)](https://github.com/tuda-hpclab/FTIO) \
+* [**FTIO**](https://github.com/tuda-hpclab/FTIO) \
   captures periodic I/O using frequency techniques.
   
-* [**Neurograph** (local repository)](https://github.com/tuda-hpclab/neurograph) \
+* [**Neurograph**](https://github.com/tuda-hpclab/neurograph) \
    is a library of graph algorithms designed for neuroscientific applications.
   
-* [**NORC** (local repository)](https://github.com/tuda-hpclab/norc) \
+* [**NORC**](https://github.com/tuda-hpclab/norc) \
   automates the acquisition and analysis of hardware performance counters' noise resilience in HPC systems.
 
-* [**RELeARN** (local repository)](https://github.com/tuda-hpclab/RELeARN) \
+* [**RELeARN**](https://github.com/tuda-hpclab/RELeARN) \
   is a scalable brain simulator for structural plasticity.
 
-* [**TMIO** (local repository)](https://github.com/tuda-hpclab/TMIO) \
+* [**TMIO**](https://github.com/tuda-hpclab/TMIO) \
   traces synchronous and asynchronous MPI-IO of HPC applications.
   
   
