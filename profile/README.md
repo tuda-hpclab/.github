@@ -1,7 +1,7 @@
 # High-Performance Computing Lab @ TU Darmstadt
 We are the [High-Performance Computing Lab](https://www.hpclab.tu-darmstadt.de/) at the Technical University of Darmstadt.
 We develop various open-source software packages related to our field of research:
-* [**DiscoPoP** (external repository)](https://github.com/discopop-project/discopop) [(website)](https://www.discopop.tu-darmstadt.de/) \
+* [**DiscoPoP**](https://github.com/tuda-hpclab/discopop) [(website)](https://www.discopop.tu-darmstadt.de/) \
 helps software developers parallelize their programs with threads by discovering potential parallelism and making recommendations on how to exploit them. 
 
 * [**ElastiSim** (external repository)](https://github.com/elastisim) [(website)](https://elastisim.github.io) \
