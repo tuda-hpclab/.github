@@ -10,7 +10,7 @@ helps software developers parallelize their programs with threads by discovering
 * [**Ensima**](https://github.com/tuda-hpclab/ensima) \
   uses Bayesian optimization to accelerate parameter tuning for expensive finite element simulations.
 
-* [**Extra-P** (external repository)](https://github.com/extra-p/extrap) \
+* [**Extra-P**](https://github.com/tuda-hpclab/extrap) \
   helps developers analyze the scaling behavior of parallel programs by learning performance models automatically from a small set of performance measurements.
 
 * [**FTIO**](https://github.com/tuda-hpclab/FTIO) \
